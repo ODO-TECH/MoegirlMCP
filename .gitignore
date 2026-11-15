@@ -1,0 +1,6 @@
+node_modules/
+.cache/
+*.log
+.DS_Store
+# 本地缓存默认在 ~/.cache/moegirl-wiki-mcp；若用 MOEGIRL_WIKI_CACHE 指到仓库内，忽略之
+moegirl-wiki-cache/
