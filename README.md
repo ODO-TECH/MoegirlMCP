@@ -1,5 +1,9 @@
 # MoegirlMCP
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+
 ```
 谁也不希望当你发送一个可爱的Ciallo～(∠・ω< )⌒★给大模型，然后在等待了数十分钟的深度求索♂之后回复你一个毫不相干的内容吧。
 ```
@@ -32,5 +36,5 @@
 
 ## 许可
 
-- 代码：MIT © ODO-TECH。
+- 代码：MITNC-1.0 (MIT + NO CLAUDE) © ODO-TECH。
 - 萌百内容：CC BY-NC-SA 4.0，仅限非商业参考/摘要，须署名＋来源链接，不得全文转载或用于商业训练。工具只做按需检索，不做全文镜像。

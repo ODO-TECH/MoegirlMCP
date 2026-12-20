@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Stdio MCP server for Moegirl (萌娘百科, Chinese ACG / memes / anime / characters). Text-first, rate-limited, disk-cached, cross-platform (Node >= 18, incl. Android Termux).",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "ODO-TECH",
   "repository": {
     "type": "git",
