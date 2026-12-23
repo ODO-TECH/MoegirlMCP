@@ -23,13 +23,13 @@ MCP 是常驻的：server 一旦接进客户端，工具定义就跟着每一个
 
 ### 装 Skill
 
-- 从本仓库的 [Releases](https://github.com/ODO-TECH/MoegirlMCP/releases/latest) 下载 `moegirl-wiki.zip`，解压到客户端的 skills 目录（如 `~/.claude/skills/`、`~/.codex/skills/`，以你用的客户端为准），得到 `<skills目录>/moegirl-wiki/SKILL.md`。
+- 从本仓库的 [Releases](https://github.com/ODO-TECH/MoegirlMCP/releases/latest) 下载 `moegirl-wiki.zip`，解压到客户端的 skills 目录（如 `~/.codex/skills/`，以你用的客户端为准），得到 `<skills目录>/moegirl-wiki/SKILL.md`。
 - 或者直接把仓库里的 [`skills/moegirl-wiki/`](skills/moegirl-wiki/) 整个目录复制过去。
 - 不需要 `npm install`，Node ≥ 18 即可直跑。MCP 照常可用；两者同装时，skill 内的约定是优先走已连通的 MCP，MCP 未连通才用本地脚本。如果只想省上下文，也可以只装 skill、不注册 MCP。
 
 ## 部署（MCP JSON）
 
-在客户端（Qoder / Claude Desktop 等）的 MCP 配置里加入：
+在客户端（Rikkahub desktop Plus/ Codex 等）的 MCP 配置里加入：
 
 ```json
 {
